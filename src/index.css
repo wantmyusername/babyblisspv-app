@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Un pequeño truco para que los inputs se vean increíbles sin escribir mil clases */
+@layer components {
+  .input-modern {
+    @apply mt-1 block w-full rounded-md border-0 py-3 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 placeholder:text-gray-400 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6 transition-all;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-x-2 rounded-lg px-4 py-2.5 text-sm font-semibold shadow-sm transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2;
+  }
+}
